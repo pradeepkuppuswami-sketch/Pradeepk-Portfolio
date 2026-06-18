@@ -1,6 +1,6 @@
-import deepFakeImage from "../Assets/Deep Fake.png";
-import puppyImage from "../Assets/Puppy Market Place.png";
-import mobileProjectImage from "../Assets/Final Year.jpeg";
+import deepFakeImage from "../Assets/deepfake.png";
+import puppyImage from "../Assets/puppymarketplace.png";
+import mobileProjectImage from "../Assets/finalyear.jpeg";
 export default function Projects() {
   return (
     <section
