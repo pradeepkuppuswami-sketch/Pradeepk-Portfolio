@@ -1,5 +1,5 @@
 import profileImage from "../Assets/sympoosiyam.jpg";
-import { FaGithub } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 
 export default function Hero() {
